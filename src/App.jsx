@@ -1,37 +1,49 @@
+import { useState } from 'react'
 import './App.css'
+import Home from './components/Home'
+import Photography from './components/Photography'
+import SoundEngineering from './components/SoundEngineering'
 
 function App() {
+  const [currentPage, setCurrentPage] = useState('home')
+
+  const renderPage = () => {
+    switch(currentPage) {
+      case 'photography': return <Photography />
+      case 'sound': return <SoundEngineering />
+      default: return <Home />
+    }
+  }
+
   return (
     <div className="portfolio">
-      <header className="hero">
-        <h1>David Smith</h1>
-        <p>Web Developer</p>
-      </header>
-      
-      <section className="about">
-        <h2>About</h2>
-        <p>I'm a passionate web developer with experience in modern technologies.</p>
-      </section>
-      
-      <section className="projects">
-        <h2>Projects</h2>
-        <div className="project-grid">
-          <div className="project">
-            <h3>Project 1</h3>
-            <p>Description of your first project</p>
-          </div>
-          <div className="project">
-            <h3>Project 2</h3>
-            <p>Description of your second project</p>
-          </div>
+      <nav className="navbar">
+        <div className="nav-brand">DG</div>
+        <div className="nav-links">
+          <button 
+            onClick={() => setCurrentPage('home')}
+            className={currentPage === 'home' ? 'active' : ''}
+          >
+            Home
+          </button>
+          <button 
+            onClick={() => setCurrentPage('photography')}
+            className={currentPage === 'photography' ? 'active' : ''}
+          >
+            Photography
+          </button>
+          <button 
+            onClick={() => setCurrentPage('sound')}
+            className={currentPage === 'sound' ? 'active' : ''}
+          >
+            Sound Engineering
+          </button>
         </div>
-      </section>
+      </nav>
       
-      <section className="contact">
-        <h2>Contact</h2>
-        <p>Email: david@example.com</p>
-        <p>GitHub: github.com/david</p>
-      </section>
+      <main className="main-content">
+        {renderPage()}
+      </main>
     </div>
   )
 }
