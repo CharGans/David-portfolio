@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import './App.css'
-import Home from './components/Home'
-import Photography from './components/Photography'
-import SoundEngineering from './components/SoundEngineering'
+import Home from './components/Home/Home'
+import Photography from './components/Photography/Photography'
+import SoundEngineering from './components/SoundEngineering/SoundEngineering'
 
 function App() {
   const [currentPage, setCurrentPage] = useState('home')
@@ -24,7 +24,7 @@ function App() {
             onClick={() => setCurrentPage('home')}
             className={currentPage === 'home' ? 'active' : ''}
           >
-            Home
+            About Me
           </button>
           <button 
             onClick={() => setCurrentPage('photography')}
@@ -36,7 +36,7 @@ function App() {
             onClick={() => setCurrentPage('sound')}
             className={currentPage === 'sound' ? 'active' : ''}
           >
-            Sound Engineering
+            Audio Engineering
           </button>
         </div>
       </nav>

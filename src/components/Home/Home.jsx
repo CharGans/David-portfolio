@@ -1,3 +1,5 @@
+import './Home.css'
+
 function Home() {
   return (
     <>
@@ -10,13 +12,11 @@ function Home() {
       </section>
       
       <section className="about">
-        <div className="container">
-          <div className="section-header">
-            <h2>About Me</h2>
-            <div className="line"></div>
-          </div>
-          <p>I'm a multidisciplinary creative professional specializing in sound engineering, with a passion for photography.</p>
+        <div className="section-header">
+          <h2>About Me</h2>
+          <div className="line"></div>
         </div>
+        <p>I'm a multidisciplinary creative professional specializing in sound engineering, with a passion for photography.</p>
       </section>
     </>
   )

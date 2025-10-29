@@ -1,0 +1,46 @@
+/* Sound Engineering Component Styles */
+.sound-engineering {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+.sound-engineering h2 {
+  color: #ffffff;
+}
+
+.sound-engineering .line {
+  background: linear-gradient(to right, #ffffff, transparent);
+}
+
+.sound-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 3rem;
+  max-width: 1000px;
+}
+
+.sound-item {
+  padding: 2rem;
+  border: 1px solid #333333;
+  background: rgba(255, 255, 255, 0.02);
+  transition: all 0.3s ease;
+}
+
+.sound-item:hover {
+  border-color: #666666;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.sound-item h3 {
+  font-size: 1.3rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.sound-item p {
+  color: #cccccc;
+  font-weight: 300;
+  line-height: 1.6;
+}
